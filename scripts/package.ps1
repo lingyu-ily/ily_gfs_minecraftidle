@@ -1,7 +1,7 @@
 $ErrorActionPreference = 'Stop'
 $root = Split-Path -Parent $PSScriptRoot
 $dist = Join-Path $root 'dist'
-$name = 'ily_gfs_minecraftidle-1.0.1.c7s.zip'
+$name = 'ily_gfs_minecraftidle-1.0.2.c7s.zip'
 $output = Join-Path $dist $name
 New-Item -ItemType Directory -Force -Path $dist | Out-Null
 

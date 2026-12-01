@@ -1,10 +1,10 @@
 # Minecraft 無人自動關機
 
-適用於 **Calagopus 1.2.10**。面板定時查詢 Minecraft Java 伺服器的線上人數，確認空服達到設定時間後，透過 Wings 正常停止遊戲伺服器。
+適用於 **Calagopus 1.2.10 與 1.2.11**。面板定時查詢 Minecraft Java 伺服器的線上人數，確認空服達到設定時間後，透過 Wings 正常停止遊戲伺服器。
 
 ## 安裝與設定
 
-1. 在可建置擴充套件的 Calagopus 1.2.10 heavy 環境中，從「管理後臺 → 擴充套件」上傳 `dist/ily_gfs_minecraftidle-1.0.1.c7s.zip`。已安裝 1.0.0 時，請直接更新擴充。套用擴充，以 `DATABASE_MIGRATE=true` 重新啟動面板，讓擴充移轉隨資料庫遷移執行。部署分離式面板時，請在負責背景工作的主面板啟用 `APP_PRIMARY=true`。
+1. 在可建置擴充套件的 Calagopus heavy 環境中，從「管理後臺 → 擴充套件」上傳 `dist/ily_gfs_minecraftidle-1.0.2.c7s.zip`。已安裝舊版時，請直接更新擴充。套用擴充，以 `DATABASE_MIGRATE=true` 重新啟動面板，讓擴充移轉隨資料庫遷移執行。部署分離式面板時，請在負責背景工作的主面板啟用 `APP_PRIMARY=true`。
 2. 開啟擴充設定，選取要套用的 **Minecraft Java** Egg，再設定等待時間。預設是 **15 分鐘**，可填入 **1–1440** 的整數。清空 Egg 清單可暫停全站的無人自動關機。
 3. 使用所選 Egg 的既有與新建伺服器都**預設開啟**。擁有者可在「伺服器設定 → Minecraft 無人自動關機」關閉並儲存。子使用者需同時具備 `settings.minecraft-idle` 和 `control.stop` 才可修改。
 
