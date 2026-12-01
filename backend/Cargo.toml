@@ -1,0 +1,22 @@
+[package]
+name = "ily_gfs_minecraftidle"
+description = "Graceful automatic shutdown for empty Minecraft Java servers in Calagopus."
+version = "1.0.1"
+authors = ["Lingyu-ILY"]
+edition = { workspace = true }
+
+[dependencies]
+anyhow = { workspace = true }
+async-trait = { workspace = true }
+axum = { workspace = true }
+futures-util = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+shared = { workspace = true }
+sqlx = { workspace = true }
+tokio = { workspace = true }
+tracing = { workspace = true }
+utoipa = { workspace = true }
+utoipa-axum = { workspace = true }
+uuid = { workspace = true }
+wings-api = { workspace = true }

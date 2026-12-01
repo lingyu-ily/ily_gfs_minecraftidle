@@ -1,0 +1,2 @@
+DROP TABLE ily_gfs_minecraftidle_preferences;
+DROP TABLE ily_gfs_minecraftidle_config;

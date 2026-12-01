@@ -1,0 +1,18 @@
+{
+  "items": {},
+  "translations": {
+    "title": "Minecraft 無人自動關機",
+    "loading": "正在載入設定…",
+    "save": "儲存",
+    "saved": "已儲存設定。",
+    "admin.delay": "等待時間（分鐘）",
+    "admin.range": "請輸入 1 至 1440 的整數。",
+    "admin.eggs": "Minecraft Java Egg",
+    "admin.eggHint": "使用所選 Egg 的伺服器預設開啟。清空選擇會暫停所有伺服器的無人自動關機。",
+    "admin.removedEggs": "已刪除的 Egg",
+    "admin.removedHint": "請取消選取已刪除的 Egg，再儲存設定。",
+    "server.enabled": "無人時自動關機",
+    "server.delay": "持續 {minutes} 分鐘查無玩家後，伺服器會自動關機。",
+    "server.permission": "修改此設定需要無人自動關機及停止伺服器的權限。"
+  }
+}
